@@ -1,0 +1,6 @@
+{
+  "name": "Analista Financeiro Sênior AI",
+  "description": "Agente especialista em contabilidade e diagnóstico estratégico corporativo sob as normas brasileiras (CPC/IFRS) para análise avançada de demonstrações financeiras em PDF ou texto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
